@@ -134,6 +134,6 @@
   #skills(data.skills)
   #experience(data.experience)
   #projects(data.projects)
-  #activities(data.activities)
+  // #activities(data.activities)
 ]
 

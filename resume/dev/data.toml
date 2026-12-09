@@ -10,23 +10,24 @@ header = [
 software = [
   "AWS",
   "Azure",
-  "Docker",
-  "Kubernetes",
-  "Terraform",
-  "Ansible",
-  "Linux",
-  "FastAPI",
+  # "FastAPI",
+  "Ruby on Rails",
   "React",
   "Next.js",
   "PostgreSQL",
   "Bash",
   "Git",
+  "Docker",
+  "Kubernetes",
+  "Terraform",
+  "Ansible",
+  "Linux",
 ]
 
 [skills.programming]
 comfortable = ["Python (7yrs)", "TypeScript (4yrs)"]
-intermediate = ["Rust (3yrs)", "Java (3yrs)"]
-beginner = ["Ruby (1yr)", "Go (3mos)"]
+intermediate = ["Rust (3yrs)", "Java (3yrs)", "Ruby (1yr)"]
+beginner = ["Go (3mos)"]
 
 [experience.acre-security-devops]
 title = "Junior DevOps Developer"
@@ -51,7 +52,7 @@ bulletPoints = [
 ]
 
 [experience.deepcode-sec-swe]
-title = "Security Software Engineer"
+title = "Security Software Developer"
 description = "DeepCode"
 date = "02/2025 - 05/2025"
 location = "Ottawa, ON"
@@ -62,7 +63,7 @@ bulletPoints = [
 ]
 
 [experience.barracuda-swe]
-title = "Software Engineer (Co-Op)"
+title = "Software Developer (Co-Op)"
 description = "Barracuda Networks"
 date = "01/2023 - 04/2023"
 location = "Ottawa, ON"
@@ -72,32 +73,53 @@ bulletPoints = [
   "Diagnosed the cause of a failing health check using *Azure Linux* virtual machines and *Docker* tooling, resolving 168 false positive alerts.",
 ]
 
-[projects.ai-tinkerers-2025]
-title = "AI Software Engineer"
-description = "FastCTX - AI Tinkerers 2025"
-date = "07/2025 (1 Day)"
-location = "devpost.com/software/fastctx"
+[experience.software-secured-penetration-tester]
+title = "Penetration Tester (Co-Op)"
+description = "SoftwareSecured"
+date = "05/2022 - 08/2022"
+location = "Ottawa, ON"
 bulletPoints = [
-  "Built a back-end server for a codebase visualization tool using *Neo4J* and *LangChain*, allowing developers to see their codebase as a graph.",
-  "Added MCP functionality to a *FastAPI* server written in *Python*, allowing integrations with tools like Windsurf and Cursor.",
-  "Wrote a *Docker Compose* configuration, including healthchecks and volume specifications to ensure smooth deployments and collaboration.",
+  "Identified a hard-coded secret key in a *Ruby on Rails* microservice API using Semgrep, preventing potential account takeover.",
+  "Implemented a *Python* script to check open source vulnerability databases for security issues, saving 8 hours of work over 4 engagements.",
+  "Assessed an *AWS* cloud network, including *S3* permissions and *IAM* configurations, to identify a publicly writable S3 bucket.",
 ]
-link = "https://devpost.com/software/fastctx"
+
+# TODO: Add bullet points to this
+# [projects.homelab]
+# title = "System Administrator"
+# description = "Homelab"
+# location = "github.com/ApprenticeofEnder/homelab"
+# date = "10/2025 - Present"
+# bulletPoints = []
+# link = "https://github.com/ApprenticeofEnder/homelab"
+
+[projects.coursefull]
+title = "Software Developer"
+description = "CourseFull"
+date = "04/2024 - 03/2025"
+location = "github.com/ApprenticeofEnder/CourseFull"
+bulletPoints = [
+  "Built a data-driven, projection-based grade tracker and goal-setting app using *Ruby on Rails* and *Next.js*.",
+  "Deployed the application using *Docker Compose* secrets and *1Password* service accounts to avoid credential leaks.",
+  "Wrote 170+ automated tests in *Ruby* and *Playwright* to prevent authorization vulnerabilities and ensure change resilience.",
+]
+link = "https://github.com/ApprenticeofEnder/CourseFull"
+
 
 [projects.cybersci-nationals-2025]
-title = "Software Engineer"
-description = "CyberSci Nationals 2025"
-date = "01/2025 - 06/2025"
-location = "github.com/CyberSCI/PastChallenges/tree/main/challenges/nationals-2024-25"
+title = "Software Developer"
+description = "CyberSci"
+date = "01/2025 - Present"
+location = "github.com/CyberSCI/PastChallenges"
 bulletPoints = [
   "Designed, implemented, and deployed an intentionally vulnerable *SvelteKit* service using the *MQTT* protocol, producing 8 vulnerabilities.",
   "Created stable, reproducible deployment systems for challenges using *Terraform* and *Docker Compose*, resulting in 0 environment-based issues.",
   "Built a test suite of 16 total use cases using *Python* to assess patches during the defence challenge, which ran in under 20 seconds vs. target of 60.",
 ]
-link = "https://github.com/CyberSCI/PastChallenges/tree/main/challenges/nationals-2024-25"
+link = "https://github.com/CyberSCI/PastChallenges"
 
 [projects.uottahack-7]
-title = "Platform Engineer"
+title = "Platform Developer"
 description = "SecureVision - uOttaHack 7"
 date = "01/2025 (3 Days)"
 location = "dorahacks.io/buidl/21611"
@@ -108,12 +130,12 @@ bulletPoints = [
 ]
 link = "https://dorahacks.io/buidl/21611"
 
-[activities.ai-tinkerers-2025]
-title = "AI Tinkerers 2025"
-timeframe = "07/2025 (1 Day)"
-body = "Won Best MCP Agent and Best Async Ambient Agent with FastCTX (#link(\"https://devpost.com/software/fastctx\")[devpost.com/software/fastctx])."
-
-[activities.owasp-ottawa]
-title = "OWASP Ottawa"
-timeframe = "02/2025 (1 Day)"
-body = "Gave a talk about securing production secrets, including topics like containers, CI/CD, and Terraform."
+# [activities.ai-tinkerers-2025]
+# title = "AI Tinkerers 2025"
+# timeframe = "07/2025 (1 Day)"
+# body = "Won Best MCP Agent and Best Async Ambient Agent with FastCTX (#link(\"https://devpost.com/software/fastctx\")[devpost.com/software/fastctx])."
+#
+# [activities.owasp-ottawa]
+# title = "OWASP Ottawa"
+# timeframe = "02/2025 (1 Day)"
+# body = "Gave a talk about securing production secrets, including topics like containers, CI/CD, and Terraform."
